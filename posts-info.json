@@ -1,5 +1,13 @@
 [
   {
+  "id": "light-sqlite-injection-writeup",
+  "title": "TryHackMe Light: SQLite Injection Past a Keyword Blacklist",
+  "date": "01-12-2026",
+  "summary": "A beginner-friendly walkthrough of the TryHackMe Light room, covering error-based SQLite recon over netcat, mixed-case keyword evasion, quote balancing to replace blocked comment markers, schema mapping through sqlite_master, and the wide column dump that exposed the flag.",
+  "category": ["ctf", "web-security", "attack-techniques"],
+  "file": "posts/light-sqlite-injection-writeup.md"
+  },
+  {
   "id": "rootme-tryhackme",
   "title": "RootMe - TryHackMe Writeup",
   "date": "27-11-2026",
