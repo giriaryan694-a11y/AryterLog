@@ -1,5 +1,18 @@
 [
   {
+  "id": "whos-home-aoc-2026",
+  "title": "Who's Home? - Advent of Cyber 2026",
+  "date": "02-12-2026",
+  "summary": "A TryHackMe Advent of Cyber 2026 investigation walkthrough covering local Windows accounts, administrator group membership, account-creation events, successful logons, and identifying and disabling an unexplained privileged account.",
+  "category": [
+    "ctf",
+    "windows",
+    "incident-response",
+    "defensive-security"
+  ],
+  "file": "posts/whos-home-aoc-2026.md"
+  },
+  {
   "id": "light-sqlite-injection-writeup",
   "title": "TryHackMe Light: SQLite Injection Past a Keyword Blacklist",
   "date": "01-12-2026",
