@@ -1,5 +1,13 @@
 [
   {
+  "id": "sq1-the-unwinnable-game",
+  "title": "SQ1: The Unwinnable Game - TryHackMe Sidequest 2026",
+  "date": "06-12-2026",
+  "summary": "A TryHackMe Sidequest 2026 boot-to-root walkthrough covering client-side HMAC score tampering, command injection in a file recovery feature, reverse-shell access, operator account discovery, and privilege escalation through root-level maintenance automation.",
+  "category": ["ctf", "pentesting", "web-security", "post-exploitation", "privilege-escalation"],
+  "file": "posts/sq1-the-unwinnable-game.md"
+  },
+  {
   "id": "whos-home-aoc-2026",
   "title": "Who's Home? - Advent of Cyber 2026",
   "date": "02-12-2026",
