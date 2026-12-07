@@ -163,7 +163,8 @@ ls -la
 cat .bash_history
 ```
 
-<img width="554" height="383" alt="Screenshot 2026-12-06 200829" src="https://github.com/user-attachments/assets/5e943ad3-9380-4f90-bbe6-61ee5a685dce" />
+<img width="554" height="383" alt="Screenshot 2026-12-06 200829" src="https://github.com/user-attachments/assets/18db3f61-67a6-43ae-8dec-a5c1006e70b4" />
+
 
 
 The history shows earlier commands involving `/opt/cypher-stream`, including the use of `keygen.py` and a switch to the `operator` account.
