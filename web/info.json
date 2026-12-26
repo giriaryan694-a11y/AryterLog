@@ -116,6 +116,21 @@
         "name": "SecretBurrow",
         "url": "https://giriaryan694-a11y.github.io/SecretBurrow/",
         "description": "Client-side repository and firmware analyzer that runs locally in the browser to uncover exposed secrets, credentials, hashes, encodings, crypto material, and suspicious high-entropy data."
+      },
+      {
+        "name": "Evtxana",
+        "url": "https://giriaryan694-a11y.github.io/Evtxana/",
+        "description": "A browser-based Windows Event Log analyzer inspired by Windows Event Viewer. Open raw .evtx files or exported event data, then search, filter, inspect, and export records from a responsive workspace."
+      }
+    ]
+  },
+  {
+    "name": "Network Analysis & Packet Inspection",
+    "tools": [
+      {
+        "name": "Pcapana",
+        "url": "https://giriaryan694-a11y.github.io/Pcapana/",
+        "description": "Browser-based PCAP and PCAPNG analyzer for packet inspection, filtering, stream analysis, telephony, and media extraction."
       }
     ]
   },
